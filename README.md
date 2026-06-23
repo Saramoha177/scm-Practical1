@@ -1,1 +1,1 @@
-This repository is for Software Configuration Management practical.
+Second update for practical assignment.
