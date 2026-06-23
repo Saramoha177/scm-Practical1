@@ -1,1 +1,1 @@
-# scm-Practical1
+This repository is for Software Configuration Management practical.
